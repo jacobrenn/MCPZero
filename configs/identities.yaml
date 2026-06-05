@@ -1,0 +1,14 @@
+# Identities: mapping tokens to agent IDs
+identities:
+  agent_alpha:
+    token: "token-alpha-123"
+    description: "Data Analyst Agent"
+  agent_beta:
+    token: "token-beta-456"
+    description: "System Admin Agent"
+  agent_gamma:
+    token: "token-gamma-789"
+    description: "Auditor Agent"
+  agent_omega:
+    token: "token-omega-321"
+    description: "God Mode Agent"

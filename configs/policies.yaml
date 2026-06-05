@@ -1,0 +1,22 @@
+# Capabilities: sets of allowed tool/resource actions
+capabilities:
+  read_only_sql:
+    - "postgres_tool.query_read"
+    - "postgres_tool.list_tables"
+  full_sql:
+    - "postgres_tool.query_read"
+    - "postgres_tool.query_write"
+    - "postgres_tool.list_tables"
+  system_access:
+    - "shell_tool.execute"
+    - "filesystem_tool.read"
+    - "filesystem_tool.write"
+  audit_access:
+    - "filesystem_tool.read"
+    - "postgres_tool.query_read"
+
+# Mapping identities to capabilities
+mappings:
+  agent_alpha: ["read_only_sql"]
+  agent_beta: ["full_sql", "system_access"]
+  agent_gamma: ["audit_access"]
